@@ -1,94 +1,101 @@
-<!--
-  NEBULA.exe | GitHub Profile
-  Replace YOUR_USERNAME with your GitHub username.
--->
+&#x20;\<div align="center">
 
-<div align="center">
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080B1A,50:5425A8,100:00D4FF&height=230&section=header&text=JAYANT&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DREAM%20IN%20CODE.%20BUILD%20BEYOND%20LIMITS.&descAlignY=60&descSize=13](https://capsule-render.vercel.app/api?type=waving&color=0:080B1A,50:5425A8,100:00D4FF&height=230&section=header&text=JAYANT&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DREAM%20IN%20CODE.%20BUILD%20BEYOND%20LIMITS.&descAlignY=60&descSize=13)" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B1A,50:5425A8,100:00D4FF&height=220&section=header&text=JAYANT%20SENGAR&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=BUILDING%20THE%20FUTURE%20ONE%20COMMIT%20AT%20A%20TIME&descAlignY=60&descSize=12" width="100%"/>
+# `> HELLO, WORLD! 👾`
 
-<br/>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Hey%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Hey%2C+I)'m+Jayant+%F0%9F%91%8B;Beginner+Developer+%F0%9F%9A%80;Learning+HTML%2C+CSS+%26+JavaScript;Exploring+Python+%F0%9F%90%8D;Building+My+Digital+Universe+%E2%9C%A8" alt="Typing animation"/>
 
-### `> Hello, World! I'm Jayant 👨‍💻`
+\<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Developer+in+Progress+%F0%9F%9A%80;Turning+Ideas+Into+Reality;Exploring+Technology+%26+Innovation;Always+Learning.+Always+Building." alt="Typing SVG"/>
+\
 
-<br/>
-
-[![GitHub followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&color=5425A8&labelColor=080B1A)](https://github.com/YOUR_USERNAME?tab=followers)
-[![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=00D4FF&label=PROFILE+VIEWS)](https://github.com/YOUR_USERNAME)
-
-</div>
+\</div>
 
 ---
 
-## 🌌 SYSTEM.IDENTITY
+## 👨‍💻 ABOUT ME
 
-```yaml
-name: Jayant Sengar
-role: Developer
-location: India 🇮🇳
-currently: Exploring & Building
-mindset: Learn -> Build -> Improve
-mission: Create something extraordinary
+```python
+class Developer:
+    def __init__(self):
+        self.name = "Jayant"
+        self.role = "Beginner Developer"
+        self.country = "India 🇮🇳"
+        self.languages = ["HTML", "CSS", "JavaScript", "Python"]
+        self.interests = ["Web Development", "Programming"]
+        self.goal = "Become an exceptional developer"
+
+    def motto(self):
+        return "Dream in Code. Build Beyond Limits."
+
+me = Developer()
 ```
 
-## ⚡ TECH UNIVERSE
+- 🌱 Currently learning web development and programming.
+- 💻 Experimenting with creative ideas and coding projects.
+- 🧠 Improving my problem-solving skills every day.
+- 🚀 Working towards becoming a skilled developer.
+- ⚡ Fun fact: Every expert was once a beginner!
 
-<div align="center">
+## ⚡ MY TECH STACK
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,java,cpp,react,nodejs,git,github,vscode&theme=dark&perline=6"/>
+\<div align="center">
 
-</div>
+### Languages & Web Technologies
 
-## 🚀 CURRENT MISSION
+\<img src="[https://skillicons.dev/icons?i=html,css,js,python&theme=dark](https://skillicons.dev/icons?i=html,css,js,python&theme=dark)"/>
 
-- 🌱 Learning new technologies.
-- 💻 Building creative projects.
-- 🧠 Improving problem-solving skills.
-- 🔭 Exploring the world of development.
-- 🎯 Turning creative ideas into real products.
+### Tools & Platforms
 
-## 📊 GITHUB INTELLIGENCE
+\<img src="[https://skillicons.dev/icons?i=vscode,git,github&theme=dark](https://skillicons.dev/icons?i=vscode,git,github&theme=dark)"/>
 
-<div align="center">
+\</div>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B1A&title_color=00D4FF&icon_color=9B5CFF&text_color=FFFFFF"/>
+## 🚀 MY CURRENT MISSION
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=080B1A&ring=00D4FF&fire=9B5CFF&currStreakLabel=00D4FF"/>
+| Mission                   | Status         |
+| ------------------------- | -------------- |
+| Learn HTML                | 🟢 Learning    |
+| Master CSS                | 🟡 Improving   |
+| Practice JavaScript       | 🟡 Improving   |
+| Explore Python            | 🟡 Learning    |
+| Build real-world projects | 🚀 In progress |
 
-<br/>
+## 📊 GITHUB STATISTICS
 
-<img width="90%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B1A&title_color=00D4FF&text_color=FFFFFF"/>
+\<div align="center">
 
-</div>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=jayant&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B1A&title_color=00D4FF&icon_color=9B5CFF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=jayant&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B1A&title_color=00D4FF&icon_color=9B5CFF&text_color=FFFFFF)" />
 
-## 🛸 CONNECT WITH ME
+\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=jayant&theme=tokyonight&hide_border=true&background=080B1A&ring=00D4FF&fire=9B5CFF&currStreakLabel=00D4FF](https://github-readme-streak-stats.herokuapp.com/?user=jayant&theme=tokyonight&hide_border=true&background=080B1A&ring=00D4FF&fire=9B5CFF&currStreakLabel=00D4FF)" />
 
-<div align="center">
+\<br/>
 
-<a href="https://github.com/jayantSengar-001/">
-<img src="https://img.shields.io/badge/GitHub-080B1A?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+\<img width="65%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jayant&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B1A&title_color=00D4FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=jayant&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B1A&title_color=00D4FF&text_color=FFFFFF)" />
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-080B1A?style=for-the-badge&logo=linkedin&logoColor=00D4FF"/>
-</a>
+\</div>
 
-<a href="mailto:jayantsengar240434@acropolis.in">
-<img src="https://img.shields.io/badge/Email-080B1A?style=for-the-badge&logo=gmail&logoColor=red"/>
-</a>
+## 🌐 CONNECT WITH ME
 
-</div>
+\<div align="center">
 
----
+\<a href="[https://github.com/jayant](https://github.com/jayant)"> \<img src="[https://img.shields.io/badge/GitHub-Profile-080B1A?style=for-the-badge&logo=github&logoColor=00D4FF](https://img.shields.io/badge/GitHub-Profile-080B1A?style=for-the-badge&logo=github&logoColor=00D4FF)"/> \</a>
 
-<div align="center">
+\</div>
 
-### ✨ "Code is not just written. It's imagined, created and experienced."
+## 💜 DEVELOPER PHILOSOPHY
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:5425A8,100:080B1A&height=120&section=footer"/>
+\<div align="center">
 
-**NEBULA.exe // SYSTEM ONLINE**
+### "Dream in Code. Build Beyond Limits."
 
-</div>
+_One line of code today. One step closer to greatness tomorrow._
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:5425A8,100:080B1A&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:5425A8,100:080B1A&height=120&section=footer)" width="100%"/>
+
+**SYSTEM STATUS: ONLINE 🟢**
+
+`NEBULA.exe | Crafted by Jayant`
+
+\</div>
